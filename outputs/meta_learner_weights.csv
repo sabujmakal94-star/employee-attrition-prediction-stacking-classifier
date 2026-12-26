@@ -1,0 +1,5 @@
+base_learner,meta_coef
+RandomForest,1.5609
+GradientBoosting,0.9908
+XGBoost,2.2977
+MLP,1.416

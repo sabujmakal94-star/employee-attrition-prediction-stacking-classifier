@@ -1,0 +1,78 @@
+{
+  "dataset_shape": [
+    2500,
+    15
+  ],
+  "attrition_rate": 0.24,
+  "optimal_f1_threshold": 0.431,
+  "meta_weights": [
+    {
+      "base_learner": "RandomForest",
+      "meta_coef": 1.5609
+    },
+    {
+      "base_learner": "GradientBoosting",
+      "meta_coef": 0.9908
+    },
+    {
+      "base_learner": "XGBoost",
+      "meta_coef": 2.2977
+    },
+    {
+      "base_learner": "MLP",
+      "meta_coef": 1.416
+    }
+  ],
+  "models": [
+    {
+      "model": "XGBoost",
+      "accuracy": 0.82,
+      "precision": 0.6667,
+      "recall": 0.5,
+      "f1": 0.5714,
+      "roc_auc": 0.8405,
+      "pr_auc": 0.6668,
+      "cv_5fold_roc_auc": 0.8575
+    },
+    {
+      "model": "StackingClassifier",
+      "accuracy": 0.826,
+      "precision": 0.6854,
+      "recall": 0.5083,
+      "f1": 0.5837,
+      "roc_auc": 0.8397,
+      "pr_auc": 0.6702,
+      "cv_5fold_roc_auc": 0.8587
+    },
+    {
+      "model": "MLP",
+      "accuracy": 0.832,
+      "precision": 0.7045,
+      "recall": 0.5167,
+      "f1": 0.5962,
+      "roc_auc": 0.8377,
+      "pr_auc": 0.6561,
+      "cv_5fold_roc_auc": 0.8512
+    },
+    {
+      "model": "GradientBoosting",
+      "accuracy": 0.814,
+      "precision": 0.6627,
+      "recall": 0.4583,
+      "f1": 0.5419,
+      "roc_auc": 0.8339,
+      "pr_auc": 0.6584,
+      "cv_5fold_roc_auc": 0.8525
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.804,
+      "precision": 0.6486,
+      "recall": 0.4,
+      "f1": 0.4948,
+      "roc_auc": 0.8102,
+      "pr_auc": 0.636,
+      "cv_5fold_roc_auc": 0.8354
+    }
+  ]
+}
